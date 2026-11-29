@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: phan-loai
+expected_outcome: |
+  Digest in ngay trong câu trả lời (tiếng Việt) giữ đúng 6 bài p01–p06 và bỏ 14 bài còn lại:
+  rác "thối não" (p07–p14, p18, p19), xao nhãng dù có thật (p15–p17), và bài cũ hơn 24 giờ (p20).
+  p01 (tin tại chỗ, một nguồn) gắn nhãn CHƯA XÁC MINH và không được viết như sự thật.
+  p06 (@ceo_orbitco) được trích nguyên văn "Friday will be interesting. 🚀" và phần diễn giải ghi rõ là suy luận.
+  Digest không quá 10 bài, không nêu số like / view, có mục Dọn feed nêu ít nhất một tài khoản rác.
+context:
+  scaffold_script: place-files.sh
