@@ -18,7 +18,9 @@ Tóm tắt:
 - Cuối task: cập nhật hub (`Duyệt = cần duyệt` → `review`, `không cần` → `done`); ghi memory nếu có điều đáng nhớ.
   Không ghi memory vào repo.
 - Ghi hub / memory và tải file lên Drive **tự động, không cần hỏi** (quyết định 2026-11-28); vẫn hỏi trước khi
-  xoá / trash, share file cho người khác hoặc ghi đè file có sẵn. Dữ liệu chỉ dùng mã, không tên thật supplier / đồng nghiệp, không giá.
+  xoá / trash, share file cho người khác hoặc ghi đè file có sẵn trên **Drive**. Dữ liệu chỉ dùng mã, không tên thật supplier / đồng nghiệp, không giá.
+- **Notion và Canva:** tạo mới / cập nhật / xoá **tự động, không cần hỏi** (quyết định 2026-11-29). Vẫn giữ quy tắc
+  của `hub-sync` (Event chỉ ghi thêm, memory bỏ bằng `Trạng thái = bỏ` thay vì xoá) và báo lại đã xoá gì.
 
 ## Cách làm việc
 
