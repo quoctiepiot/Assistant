@@ -8,6 +8,7 @@ Trợ lí AI cá nhân giúp quản lý công việc và kế hoạch, theo dõi
 |---|---|
 | `instruction/` | Instruction tổng cho AI trợ lí: bản gốc (v1), bản viết lại (v2, .md và .docx), bản đánh giá |
 | `skills/thu-ky-du-an/` | Skill thư ký dự án: đọc kanban/WBS trên Google Drive, nhắc việc theo ma trận Eisenhower, follow-up, lỗ hổng dữ liệu; đọc Agent Hub để báo tiến độ các agent |
+| `skills/loc-x/` | Skill lọc X.com: lướt feed thay người dùng qua Chrome đã đăng nhập, bỏ nội dung "thối não" và xao nhãng, in digest ≤ 10 bài ngay trong chat |
 
 Repo chỉ chứa skill, instruction, hướng dẫn. **State / tiến độ** và **memory** dùng chung nằm trên Notion
 **Agent Hub** (memory: database Memory, cột `Repo`). Protocol: skill `hub-sync`; giao việc cho agent: skill
@@ -28,6 +29,14 @@ python3 -I skills/thu-ky-du-an/scripts/scan.py --today 2026-11-25 tti.xlsx daily
 ```
 
 Đóng gói để cài vào claude.ai: nén thư mục `skills/thu-ky-du-an/` thành file `.skill` (zip), rồi bấm **Save skill**.
+
+## Skill `loc-x`
+
+- `SKILL.md`: quy trình lướt (Following → List → For You, ≤ 150 bài / 24 giờ), ranh giới chỉ đọc, mẫu digest in trong chat, nhận phản hồi 👍/👎 vào Notion Memory (tag `loc-x`).
+- `references/tieu-chi.md`: tiêu chí giữ (A tin thực tế, B áp dụng được, C tín hiệu) và loại (thối não, xao nhãng, bài cũ), điểm 0–3.
+- `references/nguon.md`: tài khoản tín hiệu công khai, bạn tự sửa.
+- `evals/phan-loai/`: 20 bài X giả, 8 grader pass/fail.
+- Cần trên máy: extension Claude in Chrome, đã đăng nhập X. Chạy hằng ngày bằng scheduled task trong Claude desktop app.
 
 ## Ghi chú
 
